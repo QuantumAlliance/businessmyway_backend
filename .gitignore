@@ -20,10 +20,6 @@ pnpm-debug.log*
 
 docker/nginx/certs/*
 !docker/nginx/certs/.gitkeep
-config.bat
-branch_structure.json
-temp_auto_push.bat
-temp_interactive_push.bat
 
 # Firebase / Google Cloud sensitive credentials
 src/config/your-firebase-config.json
